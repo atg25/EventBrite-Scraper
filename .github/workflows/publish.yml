@@ -10,7 +10,6 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: read
-      id-token: write  # for PyPI trusted publishing (OIDC)
 
     steps:
       - uses: actions/checkout@v4
@@ -29,12 +28,8 @@ jobs:
         run: |
           poetry build
 
-      # Preferred: configure PyPI "Trusted Publishing" for this repo.
-      # If you prefer API-token publishing instead, add a repo secret named PYPI_API_TOKEN
-      # and uncomment the env block below.
       - name: Publish
         uses: pypa/gh-action-pypi-publish@release/v1
         with:
           packages-dir: dist/
-        # env:
-        #   PYPI_API_TOKEN: ${{ secrets.PYPI_API_TOKEN }}
+          password: ${{ secrets.PYPI_API_TOKEN }}

@@ -60,8 +60,9 @@ Note: don’t paste commands where `python` appears as a clickable markdown link
 This repo is set up to publish on git tags like `v0.1.0` via GitHub Actions.
 
 - Create a PyPI account and enable 2FA.
-- Configure **Trusted Publishing** on PyPI for this GitHub repo (recommended),
-  then push a version tag.
+- Create a PyPI API token.
+- Add it to this GitHub repo as an Actions secret named `PYPI_API_TOKEN`.
+- Push a version tag like `v0.1.0` to publish.
 
 ## Public API
 
