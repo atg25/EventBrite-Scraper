@@ -1,0 +1,30 @@
+[tool.poetry]
+name = "nyc_ai_events"
+version = "0.1.0"
+description = "Scrape/search for AI events in NYC (Eventbrite API first, HTML fallback)."
+authors = ["Andrew Gardner <atg25@njit.edu>"]
+readme = "README.md"
+packages = [{ include = "nyc_ai_events", from = "src" }]
+
+[tool.poetry.scripts]
+nyc-ai-events = "nyc_ai_events.cli:cli_entry"
+
+[tool.poetry.dependencies]
+python = ">=3.10,<3.14"
+requests = "^2.32.0"
+beautifulsoup4 = "^4.12.0"
+lxml = "^5.1.0"
+
+[tool.poetry.group.dev.dependencies]
+pytest = "^8.0.0"
+pytest-mock = "^3.12.0"
+responses = "^0.25.0"
+
+[tool.pytest.ini_options]
+minversion = "8.0"
+testpaths = ["tests"]
+addopts = "-q"
+
+[build-system]
+requires = ["poetry-core>=1.8.0"]
+build-backend = "poetry.core.masonry.api"

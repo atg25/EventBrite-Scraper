@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Fake Eventbrite Listing</title>
+  </head>
+  <body>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ItemList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "item": {
+              "@type": "Event",
+              "name": "AI for Founders",
+              "startDate": "2026-02-10T18:30:00-05:00",
+              "url": "https://www.eventbrite.com/e/ai-for-founders-123",
+              "location": {
+                "@type": "Place",
+                "name": "NYC Hub",
+                "address": {
+                  "@type": "PostalAddress",
+                  "streetAddress": "123 Main St",
+                  "addressLocality": "New York",
+                  "addressRegion": "NY"
+                }
+              }
+            }
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "item": {
+              "@type": "Event",
+              "name": "LLM Night",
+              "startDate": "2026-03-01",
+              "url": "https://www.eventbrite.com/e/llm-night-456",
+              "location": {
+                "@type": "Place",
+                "address": {
+                  "@type": "PostalAddress",
+                  "addressLocality": "Brooklyn",
+                  "addressRegion": "NY"
+                }
+              }
+            }
+          }
+        ]
+      }
+    </script>
+  </body>
+</html>
