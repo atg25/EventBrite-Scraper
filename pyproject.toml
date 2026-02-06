@@ -1,9 +1,13 @@
 [tool.poetry]
-name = "nyc_ai_events"
+name = "nyc-ai-events"
 version = "0.1.0"
 description = "Scrape/search for AI events in NYC (Eventbrite API first, HTML fallback)."
 authors = ["Andrew Gardner <atg25@njit.edu>"]
+license = "MIT"
 readme = "README.md"
+homepage = "https://github.com/atg25/EventBrite-Scraper"
+repository = "https://github.com/atg25/EventBrite-Scraper"
+keywords = ["eventbrite", "nyc", "ai", "events", "scraping", "cli"]
 packages = [{ include = "nyc_ai_events", from = "src" }]
 
 [tool.poetry.scripts]

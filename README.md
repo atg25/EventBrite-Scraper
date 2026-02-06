@@ -50,6 +50,19 @@ Note: don’t paste commands where `python` appears as a clickable markdown link
 
 - From the other project: `poetry add --editable /absolute/path/to/PyPack_EventBrite`
 
+## Install from PyPI (once published)
+
+- `pip install nyc-ai-events`
+- Then run: `nyc-ai-events --limit 10 --source auto`
+
+## Release to PyPI (maintainers)
+
+This repo is set up to publish on git tags like `v0.1.0` via GitHub Actions.
+
+- Create a PyPI account and enable 2FA.
+- Configure **Trusted Publishing** on PyPI for this GitHub repo (recommended),
+  then push a version tag.
+
 ## Public API
 
 - `nyc_ai_events.get_nyc_ai_events()` → `list[dict]` with keys: `name`, `date`, `location`, `link`
