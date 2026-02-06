@@ -52,8 +52,36 @@ Note: don’t paste commands where `python` appears as a clickable markdown link
 
 ## Install from PyPI (once published)
 
-- `pip install nyc-ai-events`
-- Then run: `nyc-ai-events --limit 10 --source auto`
+How you install depends on how you plan to use it.
+
+### Option A (recommended for the CLI): pipx
+
+`pipx` installs the CLI into an isolated environment.
+
+- `brew install pipx`
+- `pipx ensurepath`
+- Open a new terminal
+- `pipx install nyc-ai-events`
+
+Run:
+
+- `NYC_AI_EVENTS_ENABLE_SCRAPE=1 nyc-ai-events --source scrape --limit 10`
+
+### Option B (recommended for importing in a project): virtualenv
+
+- `python3 -m venv .venv`
+- `source .venv/bin/activate`
+- `python -m pip install -U pip`
+- `python -m pip install nyc-ai-events`
+
+### Option C (Poetry projects)
+
+- `poetry add nyc-ai-events`
+
+### Note for macOS (Homebrew Python)
+
+If you see `error: externally-managed-environment`, you’re trying to install into a system-managed Python.
+Use `pipx`, a virtualenv, or Poetry instead of system-wide `pip install`.
 
 ## Release to PyPI (maintainers)
 
